@@ -13,3 +13,4 @@ Reusable AI assistant skills for code review, conventions, and development workf
 | `naming-convention` | Naming conventions for functions, constants, variables, and config parameters |
 | `code-convergence-and-abstraction-boundary` | Enforce code convergence and abstraction boundary discipline |
 | `unjs-development` | Choose suitable UnJS packages by scenario and apply ecosystem best practices |
+| `alibaba-java-guidelines` | Apply Alibaba's Java Development Handbook (黄山版) when writing or reviewing Java code |
