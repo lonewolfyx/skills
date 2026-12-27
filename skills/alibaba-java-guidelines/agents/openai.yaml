@@ -1,0 +1,7 @@
+interface:
+  display_name: Alibaba Java Guidelines (黄山版)
+  short_description: Apply the Alibaba Java handbook when coding or reviewing Java
+  default_prompt: Use $alibaba-java-guidelines to review this Java change against the Huangshan edition and suggest fixes with rule references.
+
+policy:
+  allow_implicit_invocation: true
