@@ -81,3 +81,4 @@ Reference files are the source of truth. SKILL.md should link to them and summar
 | `naming-convention` | Enforcing naming conventions for functions, constants, variables, and config parameters |
 | `code-convergence-and-abstraction-boundary` | Developing, writing, refactoring, reviewing, or cleaning project code to enforce repository code convergence and abstraction boundary rules |
 | `unjs-development` | Choosing suitable UnJS packages and implementation practices by JavaScript or TypeScript development scenario |
+| `alibaba-java-guidelines` | Writing, refactoring, or reviewing Java code and related API, MyBatis, or MySQL changes against Alibaba's Java Development Handbook (黄山版) |
