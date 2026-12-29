@@ -7,6 +7,7 @@ Reusable AI assistant skills for code review, conventions, and development workf
 | Skill | Description |
 |-------|-------------|
 | `git-commit-message` | Generate Conventional Commits / Angular-style commit messages |
+| `create-pr` | Create a GitHub PR with a Conventional Commits title and a linked issue, context, description body template |
 | `review-code-quality` | Code review with reviewer mindset: bugs, coupling, maintainability |
 | `project-code-smell-report` | Generate evidence-backed code smell and technical debt reports |
 | `ts-type-naming` | TypeScript type naming: `I` prefix for interfaces, camelCase for types |

@@ -75,6 +75,7 @@ Reference files are the source of truth. SKILL.md should link to them and summar
 | Skill | Trigger |
 |-------|---------|
 | `git-commit-message` | Generating or reviewing git commit messages |
+| `create-pr` | Creating or updating GitHub PRs from the current branch |
 | `review-code-quality` | Auditing code for readability, maintainability, bugs, coupling |
 | `project-code-smell-report` | Scanning or auditing a codebase to produce an evidence-backed code smell and technical debt report |
 | `ts-type-naming` | Enforcing TypeScript type naming conventions (`I` prefix for interfaces, camelCase for types) |
