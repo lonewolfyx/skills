@@ -1,0 +1,7 @@
+interface:
+  display_name: Create PR
+  short_description: Create a GitHub PR from the current branch
+  default_prompt: Use $create-pr to create a GitHub pull request from my current branch.
+
+policy:
+  allow_implicit_invocation: true
