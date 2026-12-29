@@ -23,7 +23,7 @@ Keep the three headings exactly as written. If the target repository has its own
 - Reference the open issue this PR resolves: `resolves #123`, `fixes #456`, or `closes #789`.
 - Put each issue on its own line; GitHub renders each as a card and auto-closes it on merge.
 - Use `refs #123` for a related issue that should stay open.
-- When no open issue exists, ask the user whether to create one first; if they decline, write a one-line reason instead of leaving the section empty.
+- When no open issue exists, write `N/A`.
 
 ### 🧭 Context
 
