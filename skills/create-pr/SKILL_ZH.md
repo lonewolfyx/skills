@@ -44,7 +44,7 @@ git diff <base>...HEAD
 
 5. 按默认结构起草正文。
    各小节的填写指引见 [references/pr-body-template.md](references/pr-body-template.md)。
-   PR 语言与近期提交 subject 的主要语言保持一致（`git log -3 --format=%s`），忽略 type 前缀、标识符和通用初始化提交；当提交历史不清晰或不可读时，回退到对话语言。
+   PR 标题与正文一律使用英文，无论提交 subject、仓库历史或对话语言是什么。
    只写 diff 能支撑的内容。省略套话、未经验证的声明，以及对未变更区域的描述。
    不要在正文中粘贴 token、密钥、用户数据或完整 payload。
 

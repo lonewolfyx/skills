@@ -44,7 +44,7 @@ When the PR reverts a prior commit, use the `revert: ` form instead.
 
 5. Draft the body with the default shape.
 Follow the per-section guidance in [references/pr-body-template.md](references/pr-body-template.md).
-Match the PR language to the majority language of recent commit subjects (`git log -3 --format=%s`), ignoring type prefixes, identifiers, and generic setup messages; fall back to the conversation language when history is unclear or unreadable.
+Write the title and body in English regardless of commit subjects, repository history, or conversation language.
 Write only what the diff supports. Omit filler, unverified claims, and statements about unchanged areas.
 Do not paste tokens, secrets, user records, or full payloads into the body.
 
